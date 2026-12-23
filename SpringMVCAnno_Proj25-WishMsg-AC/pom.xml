@@ -51,6 +51,6 @@
 		<finalName>SpringMVCAnno_Proj25-WishMsg-AC</finalName>
 	</build>
 	<properties>
-		<spring.version>6.2.19</spring.version>
+		<spring.version>7.0.9</spring.version>
 	</properties>
 </project>
